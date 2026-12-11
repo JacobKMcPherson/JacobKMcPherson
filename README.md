@@ -47,7 +47,6 @@
   <img align="right" width="30%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=1241595878&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false" alt="Spotify">
 </a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JacobKMcPherson&show_icons=true&theme=transparent&rank_icon=github" alt="GitHub stats">
 <img height="165" src="https://streak-stats.demolab.com?user=JacobKMcPherson&theme=transparent" alt="GitHub streak stats">
 
 <p align="center">
