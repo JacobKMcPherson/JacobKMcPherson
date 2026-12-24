@@ -1,3 +1,6 @@
+<table>
+  <tr>
+    <td width="70%" valign="top">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=620&lines=Pharmacy+%7C+Pharmacology+%7C+Infectious+Diseases;Bioinformatics+%7C+Cheminformatics+%7C+AI;Always+building+and+learning" alt="Typing SVG">
 
 🔬 Scholarly works
@@ -43,15 +46,19 @@
 <a href="https://julialang.org/"><img src="https://img.shields.io/badge/-Julia-9558B2?logo=julia&logoColor=white" alt="Julia"></a>
 <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" alt="Supabase"></a>
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=1241595878&redirect=true">
-  <img align="right" width="30%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=1241595878&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false" alt="Spotify">
-</a>
-
 <img height="165" src="https://streak-stats.demolab.com?user=JacobKMcPherson&theme=transparent" alt="GitHub streak stats">
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/JACOBKMCPHERSON/JACOBKMCPHERSON/output/github-snake.svg" alt="Snake animation" />
 </p>
+    </td>
+    <td width="30%" valign="top">
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=1241595878&redirect=true">
+  <img width="100%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=1241595878&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false" alt="Spotify">
+</a>
+    </td>
+  </tr>
+</table>
 
 <!--
 [![](https://img.shields.io/badge/colorspace-%233B8EA5?logo=R&logoColor=white)](https://CRAN.R-project.org/package=colorspace)
